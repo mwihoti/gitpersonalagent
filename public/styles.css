@@ -307,6 +307,7 @@ summary { cursor: pointer; font-size: 13px; color: var(--muted); }
   .sidebar-footer { position: absolute; top: 14px; right: 16px; margin: 0; }
   #storage-status { display: none; }
   .sidebar-footer .quiet-button { text-align: right; font-size: 10px; }
+  .donate-mini { display: block; }
   .connection { font-size: 10px; }
   .workspace { min-height: calc(100vh - 108px); }
   .topbar { flex-wrap: wrap; padding: 17px 18px; gap: 12px; }
@@ -370,4 +371,21 @@ summary { cursor: pointer; font-size: 13px; color: var(--muted); }
 .support-actions a { white-space: nowrap; }
 .support-contact a { color: inherit; }
 @media (max-width: 760px) { .support-card { display: none; } }
+.donate-dialog { width: min(420px, calc(100% - 32px)); max-height: calc(100vh - 32px); overflow-y: auto; }
+.donate-label { margin-top: 16px; font-size: 12px; color: var(--muted); }
+.donate-presets { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
+.donate-presets .button[aria-pressed="true"] { background: var(--ink); color: #fff; border-color: var(--ink); }
+.donate-dialog textarea { width: 100%; resize: vertical; }
+.donate-count { justify-self: end; font-size: 11px; }
+.donate-fallback { margin: 18px 0 0; font-size: 12px; }
+.donate-fallback code { font-size: 11px; background: #edf1f5; padding: 1px 4px; border-radius: 3px; overflow-wrap: anywhere; }
+.donate-fallback .text-button { display: inline; padding: 0 0 0 4px; }
+.donate-summary { margin: 4px 0 0; font-size: 18px; text-align: center; }
+.donate-qr { width: 232px; max-width: 100%; margin: 10px auto; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.donate-qr svg { display: block; width: 100%; height: auto; }
+.donate-invoice-actions { display: flex; gap: 8px; margin-top: 12px; }
+.donate-invoice-actions .button { flex: 1; }
+#donate-pr { font-family: var(--mono); font-size: 11px; }
+#donate-status, #donate-note { margin: 12px 0 0; font-size: 12px; }
+.donate-mini { display: none; }
 .telegram-cta .cta-steps code { font-size: 11px; background: #edf1f5; padding: 1px 4px; border-radius: 3px; }
