@@ -389,3 +389,9 @@ summary { cursor: pointer; font-size: 13px; color: var(--muted); }
 #donate-status, #donate-note { margin: 12px 0 0; font-size: 12px; }
 .donate-mini { display: none; }
 .telegram-cta .cta-steps code { font-size: 11px; background: #edf1f5; padding: 1px 4px; border-radius: 3px; }
+
+.topbar-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+.donate-strip { margin: 28px 26px 20px; padding: 14px 16px; display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); }
+.donate-strip div { display: grid; gap: 2px; font-size: 12px; color: var(--muted); }
+.donate-strip strong { color: var(--ink); font-size: 13px; }
+@media (max-width: 760px) { .donate-top { display: none; } .donate-strip { margin: 20px 16px 16px; } }
