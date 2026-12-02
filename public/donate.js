@@ -8,7 +8,7 @@
   if (typeof module === 'object' && module.exports) module.exports = factory();
   else root.Donate = factory();
 })(typeof globalThis !== 'undefined' ? globalThis : this, function () {
-  const ADDRESS = 'bloomingloyal491508@getalby.com';
+  const ADDRESS = 'danmwi@blink.sv';
   const MIN_SATS = 1;
   const MAX_SATS = 1000000;
   const PRESETS = [21, 1000, 21000];

@@ -328,7 +328,7 @@ const PERSONAL_HELP =
 
 // Closes /help for everyone.
 const SUPPORT_HELP =
-  "\n\nLike it? Send sats: ⚡ bloomingloyal491508@getalby.com\nFeedback: @Mwihoti";
+  "\n\nLike it? Send sats: ⚡ danmwi@blink.sv\nFeedback: @Mwihoti";
 
 function cleanText(value) {
   return String(value || "")

@@ -41,7 +41,7 @@ function service(behaviour = {}) {
   const fetch = async url => {
     calls.push(String(url));
     if (behaviour.offline) throw new TypeError('Failed to fetch');
-    if (String(url).startsWith('https://getalby.com/.well-known/lnurlp/')) return { json: async () => params };
+    if (String(url).startsWith('https://blink.sv/.well-known/lnurlp/')) return { json: async () => params };
     const sats = Number(new URL(url).searchParams.get('amount')) / 1000;
     if (behaviour.reply) return { json: async () => behaviour.reply(sats) };
     return { json: async () => ({ pr: invoiceFor(sats), verify: 'https://pay.example/verify/abc' }) };
@@ -56,7 +56,7 @@ test('creates an invoice for the chosen amount and carries the message', async (
   assert.equal(result.invoice, invoiceFor(1000));
   assert.equal(result.verifyUrl, 'https://pay.example/verify/abc');
   assert.equal(result.comment, 'Great tool!');
-  assert.equal(calls[0], 'https://getalby.com/.well-known/lnurlp/bloomingloyal491508');
+  assert.equal(calls[0], 'https://blink.sv/.well-known/lnurlp/danmwi');
   const callback = new URL(calls[1]);
   assert.equal(callback.searchParams.get('amount'), '1000000');
   assert.equal(callback.searchParams.get('comment'), 'Great tool!');
